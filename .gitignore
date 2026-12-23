@@ -1,0 +1,22 @@
+# Build outputs
+*.o
+*.d
+*.out
+/warehouse
+/warehouse_tests
+/build/
+
+# Local warehouse state and test files
+warehouse_save.txt
+warehouse_save.txt.writing*/
+.warehouse-test.*/
+*.tmp
+
+# Local editor settings and submission files
+.vscode/
+.idea/
+.env
+.env.*
+/Report.pdf
+/Project_*.tar.gz
+/output/
